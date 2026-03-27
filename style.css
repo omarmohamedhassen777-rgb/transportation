@@ -1,0 +1,73 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+video {
+    position: absolute;
+    z-index: -99999;
+    width:100vw;
+    height:100vh;
+    object-fit:cover;
+}
+
+body {
+    background:  rgba(255,255,255,0.74);
+    margin: 50px auto;
+    font-family: "railway";
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin: 1em;
+}
+
+input ,select {
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    padding: 0.3em;
+    background-color: #fbfbfb;
+    border: solid 1px #ccc;
+    resize: vertical;
+    border-radius: 10px;
+}
+
+input[type=checkbox], input[type=radio] {
+    display: inline;
+    width: auto;
+}
+
+.inline-label {
+    display: inline;
+    width: auto;
+}
+
+option {
+    color: rgb(0,0,0);
+    background: rgba(255,255,255);
+}
+
+select {
+    color: indigo;
+}
+
+.hamada , .hamody {
+    background-color: #8e55d8;
+    color: white;
+    transition: 0.3s;
+}
+
+.hamada:hover {
+    background-color: green;
+}
+
+.hamody:hover {
+    background-color: red;
+}
